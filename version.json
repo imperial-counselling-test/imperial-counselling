@@ -1,10 +1,10 @@
 {
-  "version": "1.0.23.6",
-  "bundle": "bundle-1.0.23.6.zip",
-  "sha256": "58f3f28420acd237e92582eda9addfe092273cc19ea390a1214c08d5cd3cabed",
+  "version": "1.0.24.1",
+  "bundle": "bundle-1.0.24.1.zip",
+  "sha256": "7ad5f7ccf21e355f85003b06241ac57a467e0f792acd6eba2348aebc083e7313",
   "minShell": 1,
   "schema": 2,
   "notes": "",
-  "releasedAt": "2026-11-24T01:24:45.059Z",
+  "releasedAt": "2026-11-29T07:35:30.802Z",
   "apk": "imperial-counselling-test-latest.apk"
 }
